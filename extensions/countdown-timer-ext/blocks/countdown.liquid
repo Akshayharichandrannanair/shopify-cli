@@ -1,0 +1,15 @@
+{% schema %}
+  {
+    "name": "Countdown Timer",
+    "target": "section",
+    "settings": []
+  }
+{% endschema %}
+
+<div 
+  class="countdown-timer-widget"
+  data-shop="{{ shop.permanent_domain }}"
+  style="margin: 20px 0;"
+></div>
+
+<script src="{{ 'widget.js' | asset_url }}" defer="defer"></script>

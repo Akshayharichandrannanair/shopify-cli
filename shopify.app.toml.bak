@@ -1,0 +1,26 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+[app]
+client_id = "4ebd648c54cdd455d09ab9dce2935828"
+name = "countdown-timer-app"
+application_url = "http://localhost:3000"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[webhooks]
+api_version = "2026-04"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products"
+
+[auth]
+redirect_urls = [ "http://localhost:3000/api/auth" ]
+
+[app_proxy]
+url = "http://localhost:3000/api/widget"
+subpath = "widget"
+prefix = "apps"
